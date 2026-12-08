@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b14">
+  <title>ADITYAVEX | Minecraft Studio</title>
+  <style>
+    :root{--bg:#070b14;--panel:#0d1525;--blue:#168cff;--cyan:#52c7ff;--text:#edf6ff;--muted:#9db0c8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#102b4d 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#070b14eF;border-bottom:1px solid #1c3450;backdrop-filter:blur(14px)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-weight:950;letter-spacing:2px;font-size:1.25rem}.logo span{color:var(--cyan)}
+    .links{display:flex;gap:24px;color:var(--muted);font-size:.94rem}.links a:hover{color:white}
+    .btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 20px;border-radius:10px;background:linear-gradient(100deg,var(--blue),#0758c7);color:white;font-weight:800;border:0;cursor:pointer;box-shadow:0 8px 30px #087dff30}
+    .hero{padding:100px 0 85px;min-height:540px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:36px}
+    .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.8rem,7vw,5.8rem);line-height:.98;margin:18px 0;letter-spacing:-3px}.glow{color:var(--cyan);text-shadow:0 0 32px #168cff88}
+    .lead{color:var(--muted);font-size:1.1rem;line-height:1.8;max-width:610px}.hero-art{min-height:300px;border:1px solid #1b4c7a;border-radius:26px;background:linear-gradient(145deg,#12345b,#0b1424 60%);display:grid;place-items:center;box-shadow:0 0 70px #087dff22;position:relative;overflow:hidden}
+    .pixel{font-size:clamp(6rem,17vw,12rem);filter:drop-shadow(0 0 28px #168cff88);transform:rotate(-8deg)}
+    section{padding:70px 0}.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0}.section-head p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;border:1px solid #1a3554;border-radius:18px;background:linear-gradient(145deg,#101d31,#0b1220);transition:.2s}.card:hover{transform:translateY(-5px);border-color:var(--blue)}.icon{font-size:2rem}.card h3{margin:15px 0 8px}.card p{color:var(--muted);line-height:1.7;margin:0}
+    .updates{display:grid;grid-template-columns:1fr 1fr;gap:18px}.update{padding:24px;border-radius:16px;background:#0d1728;border:1px solid #1a3554}.tag{font-size:.72rem;color:var(--cyan);font-weight:800;letter-spacing:1.5px}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center}.about-box{border-radius:20px;min-height:230px;display:grid;place-items:center;background:linear-gradient(135deg,#123c69,#0b1424);font-size:5rem;border:1px solid #1b4c7a}.about p{color:var(--muted);line-height:1.8}
+    .form-wrap{max-width:700px;margin:auto;padding:30px;border:1px solid #1b4c7a;background:linear-gradient(145deg,#101d31,#0b1220);border-radius:22px;box-shadow:0 0 55px #087dff15}
+    label{display:block;font-weight:700;margin:16px 0 8px}input,textarea{width:100%;padding:14px;border:1px solid #29415f;background:#080f1c;color:white;border-radius:10px;font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #168cff20}textarea{min-height:120px;resize:vertical}.hint{font-size:.84rem;color:var(--muted);line-height:1.6}.form-wrap button{width:100%;margin-top:20px;font-size:1rem}
+    .status{margin-top:14px;color:var(--cyan);font-weight:700;line-height:1.5}footer{border-top:1px solid #1c3450;padding:30px 0;color:var(--muted);text-align:center}footer strong{color:white}
+    @media(max-width:760px){.links{gap:12px;font-size:.8rem}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding:75px 0 55px}.hero-art{min-height:220px}.grid{grid-template-columns:1fr}.updates,.about{grid-template-columns:1fr}.form-wrap{padding:22px}nav{height:64px}.logo{font-size:1rem}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#home">ADITYA<span>VEX</span></a>
+  <div class="links"><a href="#minecraft">Minecraft</a><a href="#updates">Updates</a><a href="#about">About</a><a href="#join">Join Studio</a></div>
+  <a class="btn nav-cta" href="https://youtube.com/@adityavex" target="_blank" rel="noopener">YouTube</a>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div><div class="eyebrow">Minecraft Creator • Bedrock Mobile</div>
+      <h1>WELCOME TO<br><span class="glow">ADITYAVEX</span></h1>
+      <p class="lead">Minecraft adventures, Bedrock Mobile gameplay, fun challenges and creator updates — all in one place.</p>
+      <a class="btn" href="https://youtube.com/@adityavex" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </div>
+    <div class="hero-art" aria-label="Minecraft themed pixel art"><div class="pixel">⛏️</div></div>
+  </div>
+
+  <section id="minecraft"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Explore</div><h2>Minecraft <span class="glow">Zone</span></h2><p>Everything here is about Minecraft.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">🧱</div><h3>Bedrock Mobile</h3><p>Mobile Minecraft gameplay, experiments and survival adventures.</p></article>
+      <article class="card"><div class="icon">🎬</div><h3>Shorts & Videos</h3><p>Funny moments, challenges and new Minecraft uploads.</p></article>
+      <article class="card"><div class="icon">🏆</div><h3>Challenges</h3><p>Creative Minecraft challenges and entertaining ideas.</p></article>
+    </div>
+  </div></section>
+
+  <section id="updates"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">What's new</div><h2>Creator <span class="glow">Updates</span></h2><p>News and announcements from ADITYAVEX.</p></div>
+    <div class="updates">
+      <article class="update"><div class="tag">CHANNEL NEWS</div><h3>New Minecraft content</h3><p class="hint">Check back for new video announcements and channel news.</p></article>
+      <article class="update"><div class="tag">STUDIO NEWS</div><h3>Studio applications</h3><p class="hint">Applications are open through the form below. Each application will be reviewed.</p></article>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="wrap about">
+    <div class="about-box">⛏️</div><div><div class="eyebrow">About the creator</div><h2>About <span class="glow">ADITYAVEX</span></h2><p>ADITYAVEX is a Minecraft-focused creator hub, featuring Bedrock Mobile gameplay, Shorts, challenges and updates. This website is also the place to apply to join the ADITYAVEX Studio.</p><a class="btn" href="https://youtube.com/@adityavex" target="_blank" rel="noopener">Visit YouTube ↗</a></div>
+  </div></section>
+
+  <section id="join"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Be part of the team</div><h2>Join ADITYAVEX <span class="glow">Studio</span></h2><p>Fill out the application. Submitting it does not guarantee acceptance.</p></div>
+    <div class="form-wrap">
+      <!-- Connect this form to a trusted form backend/email service before publishing. -->
+      <form id="studioForm">
+        <label for="name">Your name</label><input id="name" name="name" type="text" maxlength="80" autocomplete="name" required placeholder="Enter your name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" maxlength="254" autocomplete="email" required placeholder="you@example.com">
+        <label for="instagram">Instagram ID</label><input id="instagram" name="instagram" type="text" maxlength="50" required placeholder="@yourusername">
+        <label for="reason">Why do you want to join?</label><textarea id="reason" name="reason" maxlength="1500" required placeholder="Tell us a little about yourself and how you'd like to contribute..."></textarea>
+        <p class="hint">Only share an email address and Instagram ID you are comfortable sharing. Never enter passwords or private account details.</p>
+        <button class="btn" type="submit">Submit Studio Application</button>
+        <div class="status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+      <p class="hint">Form setup note: this demo page does not send or store applications yet. Connect a secure form backend and configure notifications to <strong>Adityavexbussiness@gmail.com</strong> before accepting applications.</p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> <strong>ADITYAVEX</strong> · Minecraft only · <a href="https://youtube.com/@adityavex" target="_blank" rel="noopener">YouTube</a></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('studioForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('formStatus').textContent =
+      'This demo form is not connected yet, so your application has NOT been sent. Please contact the site owner after the form backend is configured.';
+  });
+</script>
+</body>
+</html>
